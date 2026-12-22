@@ -104,8 +104,9 @@ What else the app sends over the internet:
   the kill points of your own marches, and your home kingdom. It goes with your sign-in so
   each player counts once. Only the combined totals are shown, never your name or governors.
   Turning error reports off stops this too.
-- **Suggestions.** If you send a suggestion, we receive your message with your Discord name and
-  ID, and basic app details.
+- **Support.** If you send us a message, we receive it with your Discord name and ID, and basic
+  app details. We keep the messages and our answers so you can read them in the app. They are
+  deleted after 180 days without activity.
 - **Updates and game data.** The app checks for new versions and downloads game data such as
   names and pictures. Like any download, the servers it contacts can see your IP address.
 
